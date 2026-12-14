@@ -2,9 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:386641,100:6A994E&amp;height=190&amp;section=header&amp;text=Haechan%20An&amp;fontSize=48&amp;fontAlignY=32&amp;fontColor=F2E8CF&amp;desc=i%20build%20tools%20and%20some%20cool%20things%20&amp;descAlignY=54&amp;descSize=18&amp;animation=fadeIn" alt="Haechan An — i build tools and some cool things " width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=386641&amp;style=flat-square" alt="profile views" />
-</p>
+
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby">
@@ -101,7 +99,7 @@ I build tools and some cool things
 - systems performance
 
 <p align="center">
-  <em>South Korea · homework everyday 🎯</em>
+  <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=386641&amp;style=flat-square" alt="profile views" />
 </p>
 
 <p align="center">
