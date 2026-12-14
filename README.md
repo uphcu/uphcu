@@ -29,7 +29,7 @@ $ ./verify --all
 
 ## 👋 About
 
-I build tools and some cool things lol — binaries, Verilog, MCP.
+I build tools and some cool things
 
 - **Verification over vibes** — it didn't run, it didn't happen
 - **Zero-dependency** — stdlib supremacy
