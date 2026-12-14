@@ -1,12 +1,14 @@
-<h1 align="center">Haechan An</h1>
-
 <p align="center">
-  <strong>Building verification-first tools for systems, binaries, and AI agents</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=3FB950,58A6FF&amp;height=190&amp;section=header&amp;text=Haechan%20An&amp;fontSize=48&amp;fontAlignY=32&amp;desc=i%20build%20tools%20and%20some%20cool%20things%20lol&amp;descAlignY=54&amp;descSize=18&amp;animation=fadeIn" alt="Haechan An — i build tools and some cool things lol" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=3FB950&center=true&vCenter=true&width=520&lines=Binary+Analysis;Reverse+Engineering;Hardware+Security;Verification-first+MCP+tools">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=3FB950&center=true&vCenter=true&width=520&lines=Binary+Analysis;Reverse+Engineering;Hardware+Security;Verification-first+MCP+tools" alt="Binary Analysis · Reverse Engineering · Hardware Security · Verification-first MCP tools" />
+  <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=3FB950&amp;style=flat-square" alt="profile views" />
+</p>
+
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby" alt="i build tools and some cool things lol" />
   </a>
 </p>
 
@@ -14,48 +16,90 @@
   <code>Binary Analysis</code> · <code>Reverse Engineering</code> · <code>Hardware Security</code> · <code>MCP</code>
 </p>
 
+<p align="center">
+  <a href="https://velog.io/@hjhc">📝 velog</a> · <a href="https://www.instagram.com/uphcu">📸 instagram (yes, this is a real link)</a>
+</p>
+
 ```text
 $ whoami
-haechan.an — South Korea
+haechan.an (allegedly)
 $ cat ./principles.txt
 verification > vibes · low-dependency · fail-closed
 $ ./verify --all
-✓ exact outcomes, reproducible results
+✓ all green. screenshots available upon request
+$ git commit -m "fix bug"
+$ git commit -m "fix the fix"
+$ git commit -m "fix the fix's fix"
+everything is fine 🫠
 ```
 
-## About
+## 👋 About
 
-I build tools and some cool things lol 
+I build tools and some cool things lol.
 
-My work spans binary testing and crash triage, large-file systems utilities, gate-level Verilog analysis, execution-verified model routing, and MCP servers for coding agents.
+Mostly binaries, giant files, Verilog netlists, and MCP servers for coding agents — stuff that breaks in staging so it doesn't break in production. (It still breaks sometimes. That's what the benchmarks are for.)
 
-- **Verification over vibes:** benchmarks that execute real code and validate exact outcomes
-- **Low-dependency engineering:** small tools that prefer the Python standard library and direct system interfaces
-- **Fail-safe behavior:** explicit isolation, fail-closed limits, and measurable boundaries
+- **Verification over vibes:** if the code didn't actually run, it didn't happen. No screenshots, no truth.
+- **Low-dependency engineering:** zero-dependency gang. `pip install`? Never met her. Python standard library supremacy.
+- **Fail-safe behavior:** fail-closed, limits on, explicit isolation. Panic is not a control-flow strategy.
 
-## Featured Projects
+## 🛠️ Weapons of Choice
+
+<p align="left">
+  <img height="36" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img height="36" alt="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+  <img height="36" alt="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
+  <img height="36" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img height="36" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img height="36" alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+  <img height="36" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+</p>
+
+## 🔥 Featured Projects (yes, they're real)
 
 | Project | What it does |
 | --- | --- |
-| [**pwnkit**](https://github.com/uphcu/pwnkit) | 4-layer binary testing, oracle-guided search, GDB crash triage, and a zero-dependency MCP server |
-| [**gatekit**](https://github.com/uphcu/gatekit) | Structural analysis and runtime flip-flop fault injection for gate-level Verilog netlists |
-| [**biggrep**](https://github.com/uphcu/biggrep) | Constant-memory, cgroup-isolated regex scanning for huge binary and memory-dump files |
-| [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Static verifier for catching scope mismatches and stale premises in agent debugging plans |
-| [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Confidence-gated LLM routing with execution-verified benchmarks for Grok APIs |
+| 🚀 [**pwnkit**](https://github.com/uphcu/pwnkit) | 4-layer binary testing, oracle-guided search, GDB crash triage, and a zero-dependency MCP server |
+| 🔌 [**gatekit**](https://github.com/uphcu/gatekit) | Structural analysis and runtime flip-flop fault injection for gate-level Verilog netlists |
+| 🔍 [**biggrep**](https://github.com/uphcu/biggrep) | Constant-memory, cgroup-isolated regex scanning for huge binary and memory-dump files |
+| 🧭 [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Static verifier for catching scope mismatches and stale premises in agent debugging plans |
+| 🎰 [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Confidence-gated LLM routing with execution-verified benchmarks for Grok APIs |
 
-## Stats
+## 📊 Numbers Go Brrr
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uphcu&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;theme=tokyonight" alt="uphcu's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=uphcu&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight" alt="uphcu's GitHub stats" />
 </p>
 
-## Also Exploring
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uphcu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="uphcu's top languages" />
+</p>
 
-- security workflows
-- Hardware reverse engineering
-- Local and autonomous agent tooling
-- Systems performance and bounded resource handling
+## 🐍 The Snake Eats My Contributions
 
 <p align="center">
-  <em>South Korea · Learning by building</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/uphcu/uphcu/blob/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/uphcu/uphcu/blob/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://github.com/uphcu/uphcu/blob/output/github-snake.svg" />
+  </picture>
+</p>
+
+## 🕵️ Also Exploring (Responsibly)
+
+- security workflows (definitely not procrastinating on homework)
+- Hardware reverse engineering (please don't ask how the netlist works)
+- Local and autonomous agent tooling (the agents are fine. probably)
+- Systems performance and bounded resource handling (we love a good memory limit)
+
+<p align="center">
+  <em>South Korea · Learning by building · homework everyday 🎯</em>
+</p>
+
+<p align="center">
+  <em>no bugs were harmed in the making of this profile. several were created.</em>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=3FB950,58A6FF&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="" width="100%" />
 </p>
