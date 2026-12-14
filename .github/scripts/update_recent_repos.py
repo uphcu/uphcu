@@ -34,10 +34,13 @@ def fetch_repos() -> list[dict]:
         return json.loads(resp.read().decode("utf-8"))
 
 
-def cell(text: str | None) -> str:
+def cell(text: str | None, limit: int | None = None) -> str:
     if not text:
         return "—"
-    return " ".join(text.split()).replace("|", "\\|")
+    clean = " ".join(text.split()).replace("|", "\\|")
+    if limit and len(clean) > limit:
+        clean = clean[:limit].rsplit(" ", 1)[0] + "…"
+    return clean
 
 
 def build_table(repos: list[dict]) -> str:
@@ -59,7 +62,7 @@ def build_table(repos: list[dict]) -> str:
                 n=i,
                 name=repo["name"],
                 url=repo["html_url"],
-                desc=cell(repo.get("description")),
+                desc=cell(repo.get("description"), limit=70),
                 lang=cell(repo.get("language")),
                 date=(repo.get("updated_at") or "")[:10] or "—",
             )
