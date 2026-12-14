@@ -25,7 +25,7 @@ $ ./verify --all
 
 ## About
 
-I build tools that reduce ambiguity and make results reproducible.
+I build tools and some cool things lol 
 
 My work spans binary testing and crash triage, large-file systems utilities, gate-level Verilog analysis, execution-verified model routing, and MCP servers for coding agents.
 
@@ -51,7 +51,7 @@ My work spans binary testing and crash triage, large-file systems utilities, gat
 
 ## Also Exploring
 
-- CTF automation and security workflows
+- security workflows
 - Hardware reverse engineering
 - Local and autonomous agent tooling
 - Systems performance and bounded resource handling
