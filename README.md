@@ -18,12 +18,6 @@
   <a href="https://velog.io/@hjhc">📝 velog</a> · <a href="https://www.instagram.com/uphcu">📸 instagram</a>
 </p>
 
-```text
-$ whoami
-haechan.an (allegedly)
-$ ./verify --all
-✓ all green 🫠
-```
 
 ## 👋 About
 
