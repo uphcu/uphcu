@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+;works+on+my+machine+tm;im+crine;6+7;deleting+code+is+my+hobby">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby" alt="i build tools and some cool things " />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+;works+on+my+machine+tm;im+crine;6+7;deleting+code+is+my+hobby" alt="i build tools and some cool things " />
   </a>
 </p>
 
