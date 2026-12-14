@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=3FB950,58A6FF&amp;height=190&amp;section=header&amp;text=Haechan%20An&amp;fontSize=48&amp;fontAlignY=32&amp;desc=i%20build%20tools%20and%20some%20cool%20things%20lol&amp;descAlignY=54&amp;descSize=18&amp;animation=fadeIn" alt="Haechan An — i build tools and some cool things lol" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:386641,100:6A994E&amp;height=190&amp;section=header&amp;text=Haechan%20An&amp;fontSize=48&amp;fontAlignY=32&amp;fontColor=F2E8CF&amp;desc=i%20build%20tools%20and%20some%20cool%20things%20lol&amp;descAlignY=54&amp;descSize=18&amp;animation=fadeIn" alt="Haechan An — i build tools and some cool things lol" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=3FB950&amp;style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=386641&amp;style=flat-square" alt="profile views" />
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby" alt="i build tools and some cool things lol" />
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;pause=1200&amp;color=386641&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=i+build+tools+and+some+cool+things+lol;works+on+my+machine+tm;verification+over+vibes+fr+fr;segfault+never+met+her;deleting+code+is+my+hobby" alt="i build tools and some cool things lol" />
   </a>
 </p>
 
@@ -72,11 +72,11 @@ Mostly binaries, giant files, Verilog netlists, and MCP servers for coding agent
 ## 📊 Numbers Go Brrr
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uphcu&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight" alt="uphcu's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=uphcu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F2E8CF&amp;title_color=386641&amp;text_color=386641&amp;icon_color=BC4749" alt="uphcu's GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uphcu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="uphcu's top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uphcu&amp;layout=compact&amp;hide_border=true&amp;bg_color=F2E8CF&amp;title_color=386641&amp;text_color=386641" alt="uphcu's top languages" />
 </p>
 
 ## 🐍 The Snake Eats My Contributions
@@ -119,5 +119,5 @@ Mostly binaries, giant files, Verilog netlists, and MCP servers for coding agent
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=3FB950,58A6FF&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:386641,100:6A994E&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="" width="100%" />
 </p>
