@@ -23,9 +23,7 @@
 
 I build tools and some cool things
 
-- **Verification over vibes** — it didn't run, it didn't happen
-- **Zero-dependency** — stdlib supremacy
-- **Fail-closed** — panic is not a strategy
+thats all
 
 ## 🛠️ Weapons
 
