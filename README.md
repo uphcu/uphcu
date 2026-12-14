@@ -49,7 +49,6 @@ thats all
 | 5 | [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Zero-dependency confidence-gated model router and execution-verified… | Python | 2026-12-12 |
 <!-- RECENT_REPOS:END -->
 
-<p align="center"><em>top 5 · auto-updated daily</em></p>
 
 ## 📊 Numbers Go Brrr
 
@@ -82,7 +81,7 @@ thats all
 <p align="center">
   🎧 <a href="https://open.spotify.com/track/1KKuoYESWoUGsau6YYoEMl"><strong>only shallow — my bloody valentine</strong></a> <em>(loveless, 1991)</em> · <a href="https://open.spotify.com/user/a9sxxdhqv68juxi9yrhiqjcoh">spotify</a>
 </p>
-
+<p align="center"><em> this is pure GOAT </em></p>
 ## 🕵️ Also Exploring
 
 - security workflows
