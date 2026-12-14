@@ -85,6 +85,20 @@ Mostly binaries, giant files, Verilog netlists, and MCP servers for coding agent
   </picture>
 </p>
 
+## 🎧 On Repeat (My Favorite Song, Fight Me)
+
+<p align="center">
+  <a href="https://open.spotify.com/track/1KKuoYESWoUGsau6YYoEMl">
+    <img src="https://i.scdn.co/image/ab67616d00001e02c3e9c9fed4906712461a35ac" alt="only shallow — my bloody valentine, loveless album cover" width="180" />
+  </a>
+</p>
+
+<p align="center">
+  🎧 <a href="https://open.spotify.com/track/1KKuoYESWoUGsau6YYoEMl"><strong>only shallow — my bloody valentine</strong></a> <em>(loveless, 1991 · 4:16 of beautiful noise)</em><br />
+  yes, it's my favorite song. yes, i will bring up <em>loveless</em> unprompted.<br />
+  <a href="https://open.spotify.com/user/a9sxxdhqv68juxi9yrhiqjcoh">my spotify profile</a> — follow responsibly 🎯
+</p>
+
 ## 🕵️ Also Exploring (Responsibly)
 
 - security workflows (definitely not procrastinating on homework)
