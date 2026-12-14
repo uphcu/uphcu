@@ -55,15 +55,19 @@ Mostly binaries, giant files, Verilog netlists, and MCP servers for coding agent
   <img height="36" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
 </p>
 
-## 🔥 Featured Projects (yes, they're real)
+## 🕒 Recently Touched Repos (Fresh Out of the Oven)
 
-| Project | What it does |
-| --- | --- |
-| 🚀 [**pwnkit**](https://github.com/uphcu/pwnkit) | 4-layer binary testing, oracle-guided search, GDB crash triage, and a zero-dependency MCP server |
-| 🔌 [**gatekit**](https://github.com/uphcu/gatekit) | Structural analysis and runtime flip-flop fault injection for gate-level Verilog netlists |
-| 🔍 [**biggrep**](https://github.com/uphcu/biggrep) | Constant-memory, cgroup-isolated regex scanning for huge binary and memory-dump files |
-| 🧭 [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Static verifier for catching scope mismatches and stale premises in agent debugging plans |
-| 🎰 [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Confidence-gated LLM routing with execution-verified benchmarks for Grok APIs |
+<!-- RECENT_REPOS:START -->
+| # | Repo | What it does | Lang | Last touched |
+| --- | --- | --- | --- | --- |
+| 1 | [**biggrep**](https://github.com/uphcu/biggrep) | Constant-memory, fail-closed cgroup v2 regex scanner for multi-GB newline-free binary files and memory dumps | Python | 2026-12-12 |
+| 2 | [**gatekit**](https://github.com/uphcu/gatekit) | Static structural analyzer, bitset-vectorized counter detector, and runtime FF force instrumenter for flat gate-level Verilog netlists | Python | 2026-12-12 |
+| 3 | [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Zero-dependency static verifier and MCP server for catching scope overgeneralization and refuted premises in debugging plans | Python | 2026-12-12 |
+| 4 | [**pwnkit**](https://github.com/uphcu/pwnkit) | 4-layer binary testing, oracle-guided search, and one-shot GDB crash-triage harness with a zero-dependency MCP server | Python | 2026-12-12 |
+| 5 | [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Zero-dependency confidence-gated model router and execution-verified benchmark harness for OpenAI-compatible & xAI APIs | Python | 2026-12-12 |
+<!-- RECENT_REPOS:END -->
+
+<p align="center"><em>top 5 most recently updated repos · auto-refreshed daily by GitHub Actions (yes, even this list is automated lol)</em></p>
 
 ## 📊 Numbers Go Brrr
 
