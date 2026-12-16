@@ -38,7 +38,7 @@ thats all
 <!-- RECENT_REPOS:END -->
 
 
-## 📊 Numbers Go Brrr
+## 📊 Stat
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=uphcu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F2E8CF&amp;title_color=386641&amp;text_color=386641&amp;icon_color=BC4749" alt="uphcu's GitHub stats" />
