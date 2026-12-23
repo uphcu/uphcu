@@ -21,9 +21,7 @@
 
 ## 👋 About
 
-I build tools and some cool things
-
-thats all
+I build only what i use
 
 ## 🕒 Recent Repos
 
