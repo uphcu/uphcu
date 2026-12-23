@@ -28,11 +28,11 @@ I build only what i use
 <!-- RECENT_REPOS:START -->
 | # | Repo | What it does | Lang | Last touched |
 | --- | --- | --- | --- | --- |
-| 1 | [**harness-vnext**](https://github.com/uphcu/harness-vnext) | — | Python | 2026-12-18 |
-| 2 | [**gatekit**](https://github.com/uphcu/gatekit) | Static structural analyzer, bitset-vectorized counter detector, and… | Python | 2026-12-16 |
-| 3 | [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Zero-dependency static verifier and MCP server for catching scope… | Python | 2026-12-16 |
-| 4 | [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Zero-dependency confidence-gated model router and execution-verified… | Python | 2026-12-16 |
-| 5 | [**biggrep**](https://github.com/uphcu/biggrep) | Constant-memory, fail-closed cgroup v2 regex scanner for multi-GB… | Python | 2026-12-12 |
+| 1 | [**leastpriv-desk**](https://github.com/uphcu/leastpriv-desk) | — | JavaScript | 2026-12-23 |
+| 2 | [**harness-vnext**](https://github.com/uphcu/harness-vnext) | — | Python | 2026-12-18 |
+| 3 | [**gatekit**](https://github.com/uphcu/gatekit) | Static structural analyzer, bitset-vectorized counter detector, and… | Python | 2026-12-16 |
+| 4 | [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Zero-dependency static verifier and MCP server for catching scope… | Python | 2026-12-16 |
+| 5 | [**grok-route-bench**](https://github.com/uphcu/grok-route-bench) | Zero-dependency confidence-gated model router and execution-verified… | Python | 2026-12-16 |
 <!-- RECENT_REPOS:END -->
 
 
