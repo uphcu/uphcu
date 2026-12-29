@@ -69,12 +69,6 @@ I build only what i use
 </p>
 <p align="center"><em> this is pure GOAT </em></p>
 
-## investing in this
-
-- security workflows
-- hardware reverse engineering
-- agent tooling
-- systems performance
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=uphcu&amp;label=profile%20views&amp;color=386641&amp;style=flat-square" alt="profile views" />
