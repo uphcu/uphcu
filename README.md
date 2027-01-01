@@ -28,11 +28,11 @@ I build only what i use
 <!-- RECENT_REPOS:START -->
 | # | Repo | What it does | Lang | Last touched |
 | --- | --- | --- | --- | --- |
-| 1 | [**shipgate-peer**](https://github.com/uphcu/shipgate-peer) | — | JavaScript | 2026-12-27 |
-| 2 | [**leastpriv-desk**](https://github.com/uphcu/leastpriv-desk) | — | JavaScript | 2026-12-23 |
-| 3 | [**harness-vnext**](https://github.com/uphcu/harness-vnext) | — | Python | 2026-12-18 |
-| 4 | [**gatekit**](https://github.com/uphcu/gatekit) | Static structural analyzer, bitset-vectorized counter detector, and… | Python | 2026-12-16 |
-| 5 | [**reasoning-checkpoint**](https://github.com/uphcu/reasoning-checkpoint) | Zero-dependency static verifier and MCP server for catching scope… | Python | 2026-12-16 |
+| 1 | [**biggrep-blood**](https://github.com/uphcu/biggrep-blood) | biggrep ported to Blood: constant-memory regex scanner for… | Python | 2027-01-01 |
+| 2 | [**shipgate-peer**](https://github.com/uphcu/shipgate-peer) | — | JavaScript | 2026-12-27 |
+| 3 | [**leastpriv-desk**](https://github.com/uphcu/leastpriv-desk) | — | JavaScript | 2026-12-23 |
+| 4 | [**harness-vnext**](https://github.com/uphcu/harness-vnext) | — | Python | 2026-12-18 |
+| 5 | [**gatekit**](https://github.com/uphcu/gatekit) | Static structural analyzer, bitset-vectorized counter detector, and… | Python | 2026-12-16 |
 <!-- RECENT_REPOS:END -->
 
 
