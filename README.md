@@ -16,9 +16,6 @@
 </p>
 
 
-## 👋 About
-
-I build only what i use
 
 ## 🕒 Recent Repos
 
