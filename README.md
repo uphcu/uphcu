@@ -10,9 +10,6 @@
   </a>
 </p>
 
-<p align="center">
-  <code>Binary Analysis</code> · <code>Reverse Engineering</code> · <code>Hardware Security</code> · <code>MCP</code>
-</p>
 
 <p align="center">
   <a href="https://velog.io/@hjhc">📝 velog</a> · <a href="https://www.instagram.com/uphcu">📸 instagram</a>
