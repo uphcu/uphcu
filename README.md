@@ -31,10 +31,6 @@
 
 
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uphcu&amp;layout=compact&amp;hide_border=true&amp;bg_color=F2E8CF&amp;title_color=386641&amp;text_color=386641" alt="uphcu's top languages" />
-</p>
-
 ## 🐍 Snake
 
 <p align="center">
